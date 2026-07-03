@@ -1,0 +1,6 @@
+Robux = 500
+Dolar = Robux / 33 * 1.5
+if Dolar < 20:
+    print ("You can buy " + str(Robux) + " Robux for " + str(Dolar) + " $")
+elif Dolar >= 20:
+    print ("You can buy " + str(Robux) + " Robux for " + str(Dolar) + "$ and you can also buy a premium membership.")
